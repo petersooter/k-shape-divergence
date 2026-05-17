@@ -1,0 +1,78 @@
+accounts:
+  - account_name: "Acme Corp"
+    implementation_status: "In Progress"
+    tier: 1
+    champion_engagement: passive
+    meeting_quality_trend: down
+    meeting_quality_avg_30d: 3.8
+    low_value_streak: 3
+    last_interaction: "2026-04-28"
+    oldest_open_item_days: 35
+    expansion_potential: low
+    milestones:
+      - name: "API credentials issued"
+        completed: "2026-01-15"
+      - name: "First successful API call"
+        completed: "2026-02-10"
+      - name: "First data flowing"
+        completed: null
+      - name: "First use case in production"
+        completed: null
+      - name: "Value articulated by customer"
+        completed: null
+
+  - account_name: "Bright Systems"
+    implementation_status: "In Progress"
+    tier: 1
+    champion_engagement: active
+    meeting_quality_trend: up
+    meeting_quality_avg_30d: 8.2
+    low_value_streak: 0
+    last_interaction: "2026-05-14"
+    oldest_open_item_days: 3
+    expansion_potential: high
+    milestones:
+      - name: "API credentials issued"
+        completed: "2026-03-01"
+      - name: "First successful API call"
+        completed: "2026-03-08"
+      - name: "First data flowing"
+        completed: "2026-03-20"
+      - name: "First use case in production"
+        completed: "2026-04-30"
+      - name: "Value articulated by customer"
+        completed: null
+
+  - account_name: "Delta Logistics"
+    implementation_status: "Stalled"
+    tier: 2
+    champion_engagement: lost
+    meeting_quality_trend: down
+    meeting_quality_avg_30d: 2.9
+    low_value_streak: 4
+    last_interaction: "2026-04-01"
+    oldest_open_item_days: 42
+    expansion_potential: low
+    milestones:
+      - name: "API credentials issued"
+        completed: "2026-01-05"
+      - name: "First successful API call"
+        completed: null
+      - name: "First data flowing"
+        completed: null
+      - name: "First use case in production"
+        completed: null
+      - name: "Value articulated by customer"
+        completed: null
+
+  - account_name: "Granite Financial"
+    implementation_status: "Implemented"
+    tier: 1
+    champion_engagement: active
+    meeting_quality_trend: stable
+    meeting_quality_avg_30d: 7.5
+    low_value_streak: 0
+    last_interaction: "2026-05-15"
+    oldest_open_item_days: 2
+    expansion_potential: high
+    milestones: []
